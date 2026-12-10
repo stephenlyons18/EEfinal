@@ -1,0 +1,10 @@
+# Built and run with Python 3.8 (2022). Install into a virtual environment:
+#   python -m venv venv && venv/bin/pip install -r requirements.txt   (Windows: venv\Scripts\pip)
+matplotlib>=3.5.2
+numpy>=1.22.3
+pandas>=1.4.2
+Pillow>=9.1.0
+scipy>=1.8.0
+# scraper.py
+beautifulsoup4
+requests
